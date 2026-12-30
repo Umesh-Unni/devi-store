@@ -1362,12 +1362,12 @@
             <button type="button" class="btn btn-primary" id="addCustomItemBtn">+ സാധനം ചേർക്കുക</button>
             <label class="btn btn-secondary" style="margin:0; cursor:pointer;">
               <span id="lblAddPhotoItem">📷 ഫോട്ടോ ചേർക്കുക</span>
-              <input type="file" id="addItemPhotoInput" accept="image/*" style="display:none;">
+              <input type="file" id="addItemPhotoInput" accept="image/*" capture="environment" style="display:none;">
             </label>
           </div>
         </div>
 
-        <input type="file" id="rowPhotoInput" accept="image/*" style="display:none;">
+        <input type="file" id="rowPhotoInput" accept="image/*" capture="environment" style="display:none;">
         <div id="formItemsContainer" style="margin-bottom:14px;"></div>
 
         <!-- Automatic Amount Calculation -->
@@ -1391,7 +1391,7 @@
           <div class="photo-upload-row">
             <label class="btn btn-secondary" style="margin:0; cursor:pointer; width:100%;">
               <span id="lblPhotoBtn">📷 ഫോട്ടോ എടുക്കുക / ചേർക്കുക</span>
-              <input type="file" id="entryPhotoInput" accept="image/*" style="display:none;">
+              <input type="file" id="entryPhotoInput" accept="image/*" capture="environment" style="display:none;">
             </label>
           </div>
           <div id="photoStatusText" style="font-size:13.5px; color:var(--muted); margin-top:5px;"></div>
